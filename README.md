@@ -19,6 +19,7 @@
 #### Skills & Plugins
 
 - [superpowers](programming/superpowers.md) - 完整开发工作流 skill 套件
+- [frontend-design](programming/frontend-design.md) - 生成高设计质量的生产级前端界面
 
 #### MCP Servers
 
