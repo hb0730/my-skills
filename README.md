@@ -37,7 +37,9 @@
 
 ### 📝 内容创作
 
-目前为空，待补充。
+#### Skills & Plugins
+
+- [baoyu-skills](content-creation/baoyu-skills.md) - 翻译、URL 抓取、图像生成、内容发布套件
 
 ---
 

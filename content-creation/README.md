@@ -4,13 +4,6 @@ Claude Code 内容创作相关的工具和配置。
 
 ---
 
-## 说明
+## Skills & Plugins
 
-此分类目前为空，后续可添加：
-
-- 文档生成工具
-- Markdown 辅助工具
-- 翻译相关 MCP Servers
-- 内容格式化工具
-
-欢迎补充相关内容。
+- [baoyu-skills](baoyu-skills.md) - 翻译、URL 抓取、图像生成、内容发布套件
